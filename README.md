@@ -1,7 +1,5 @@
 # Dibella's Wardrobe
 
-# Dibella's Wardrobe
-
 ![AI-Assisted](https://img.shields.io/badge/Code-AI--Assisted-1B7A7A?style=flat-square)
 
 Dibella's Wardrobe is a desktop previewer for Skyrim Special Edition and Anniversary Edition outfit meshes. Browse `.nif` files in a mod directory, add them to a live 3D preview, and adjust lighting and display options without launching the game.
