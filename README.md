@@ -1,10 +1,16 @@
 # Dibella's Wardrobe
 
-![Built with AI](https://img.shields.io/badge/Built%20with-100%25%20AI-1B7A7A?style=flat-square)
+# Dibella's Wardrobe
+
+![AI-Assisted](https://img.shields.io/badge/Code-AI--Assisted-1B7A7A?style=flat-square)
 
 Dibella's Wardrobe is a desktop previewer for Skyrim Special Edition and Anniversary Edition outfit meshes. Browse `.nif` files in a mod directory, add them to a live 3D preview, and adjust lighting and display options without launching the game.
 
-> **Note:** This project was built 100% by AI (prompt-driven / vibe-coded). Human involvement was strictly limited to product design, prompts, UI feedback, and testing.
+> **Note:** Implementation was heavily AI-assisted (prompt-driven). Human involvement focused on:
+> - **Architecture:** Integrating CBPC and SMP physics simulation pipelines
+> - **Resource & Dependency Integration:** Sourcing NIF loaders, skeleton assets, and SMP simulation libraries
+> - **UI/UX Design:** Defining interaction workflows and control behaviors
+> - **Iteration & QA:** Prompt engineering, visual shader tuning, and end-to-end testing
 
 ## Features
 
