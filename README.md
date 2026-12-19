@@ -9,6 +9,7 @@ Dibella's Wardrobe is a desktop previewer for Skyrim Special Edition and Anniver
 > **Note:** Implementation was heavily AI-assisted (prompt-driven). Human involvement focused on:
 > - **Architecture:** Integrating CBPC and SMP physics simulation pipelines
 > - **Resource & Dependency Integration:** Sourcing NIF loaders, skeleton assets, and SMP simulation libraries
+> - **Directory Tree Parsing:** Designing rules to resolve and flatten messy mod folder hierarchies
 > - **UI/UX Design:** Defining interaction workflows and control behaviors
 > - **Iteration & QA:** Prompt engineering, visual shader tuning, and end-to-end testing
 
